@@ -1,0 +1,7 @@
+2026-04-22 16:20:18,670 - INFO - Job started
+2026-04-22 16:20:18,671 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-22 16:20:18,674 - INFO - Rows loaded: 10
+2026-04-22 16:20:18,675 - INFO - Processed data (rolling mean + signal)
+2026-04-22 16:20:18,676 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10, 'metric': 'signal_rate', 'value': 1.0, 'latency_ms': 5, 'seed': 42, 'status': 'success'}
+2026-04-22 16:20:18,677 - INFO - Metrics saved to metrics.json
+2026-04-22 16:20:18,677 - INFO - Job completed successfully
